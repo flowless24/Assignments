@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/src/OtherPractice" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Tests/Decision_Statements_Test" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unsorted" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Tests/Loops_And_String" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unit2/If_Statements" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unit2/If_Statements_2" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unit2/Loops/For_Loop_Exercises" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unit2/Loops/While_loop_Exercises" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unit2/Strings" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unit2/Unit2_Practice" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unit2/Unit2_VariablesAndInput" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unit3/Methods" isTestSource="false" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
