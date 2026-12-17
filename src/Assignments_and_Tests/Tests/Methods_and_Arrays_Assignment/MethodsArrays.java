@@ -31,6 +31,7 @@ public class MethodsArrays {
         System.out.println();
     }
 
+    // main has test's check GitHub for full code!
     public static boolean checkScholarship(int input){
         // if statement which checks if the input is more than or equals to 5
         if (input >= 5){
