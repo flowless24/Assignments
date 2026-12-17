@@ -16,6 +16,7 @@
       <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unit2/Unit2_VariablesAndInput" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unit3/Methods" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Unit3/Arrays" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/Assignments_and_Tests/Tests/Methods_and_Arrays_Assignment" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
